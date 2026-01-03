@@ -24,4 +24,4 @@ export default defineConfig({
   plugins: [react()],
 })
 ```
-Nota: Después de cambiar esto, es obligatorio ejecutar npm run build y npx cap sync para que se apliquen los cambios en la versión nativa.
+Nota: Después de cambiar esto, es obligatorio ejecutar _npm run build_ y _npx cap sync_ para que se apliquen los cambios en la versión nativa.
